@@ -20,7 +20,7 @@ return new class extends Migration
             $table->boolean('is_active')->default(true);
             $table->integer('usage_count')->default(0);
             $table->timestamps();
-            
+
             $table->index(['department_id', 'language', 'is_active']);
         });
     }

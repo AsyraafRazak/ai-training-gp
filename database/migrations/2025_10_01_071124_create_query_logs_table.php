@@ -21,7 +21,7 @@ return new class extends Migration
             $table->string('session_id')->nullable();
             $table->timestamp('responded_at')->nullable();
             $table->timestamps();
-            
+
             $table->index(['response_type', 'language']);
             $table->index(['session_id', 'created_at']);
         });
